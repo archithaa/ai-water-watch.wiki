@@ -1,5 +1,3 @@
-# Installation & Setup
-
 This page explains how to run **AI Water Watch** locally or inside **Google Cloud Shell**, along with required dependencies and environment configuration.
 
 ---
