@@ -44,10 +44,9 @@ Broader context: multiple analyses note AI/data-center buildouts increasingly si
 |--------|---------|-------------|
 | `water_per_center` | `total_water_use_mld / data_centers` | Shows operational water use per data center |
 | `stress_score` | `(drought_index * cooling_efficiency) / ln(1 + precipitation_mm)` | A simplified heuristic to estimate water stress |
-&nbsp;
-&nbsp;
-***
 
+***
+&nbsp;
 #### Prompt used in Gemini CLI to generate the csv:
 &nbsp;
 <img width="502" height="360" alt="image" src="https://github.com/user-attachments/assets/1434dcaa-7d67-49c7-8058-52c5bf3d3efe" />
